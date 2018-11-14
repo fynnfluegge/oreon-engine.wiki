@@ -5,21 +5,21 @@ The "Oreon-Engine" project is a maven project with the parent module "oreon-engi
 The content of the submodules are explained below:
 "oe-core": engine core with its core-logic, render-loop, math framework and the scenegraph.
 
-``oe-core-opengl``: OpenGL high-level API of the engine.
-``oe-core-vulkan``: Vulkan high-level API of the engine.
+``oe-core-opengl``: OpenGL high-level Java API.
+``oe-core-vulkan``: Vulkan high-level Java API.
 
 ``oe-gl-components``: Engine components like atmosphere, terrain or post processing effects only used by the OpenGL rendering engine.
 
-"oe-vk-components": Engine components like atmosphere, terrain or post processing effects only used by the Vulkan rendering engine.
+``oe-vk-components``: Engine components like atmosphere, terrain or post processing effects only used by the Vulkan rendering engine.
 
-"oe-gl-engine": OpenGL deferred rendering pipeline and antialiasing.
+``oe-gl-engine``: OpenGL deferred rendering pipeline and antialiasing.
 
-"oe-vk-engine": Vulkan deferred rendering pipeline and antialiasing.
+``oe-vk-engine``: Vulkan deferred rendering pipeline and antialiasing.
 
-"oe-common-ui": Generic User Interface API.
+``oe-common-ui``: Generic User Interface API.
 
-"oe-common-world": Generic Terrain/Planet and Water API.
+``oe-common-world``: Generic Terrain/Planet and Water API.
 
-"examples-opengl": OpenGL examples.
+``examples-opengl``: OpenGL examples.
 
-"examples-vulkan": Vulkan examples
+``examples-vulkan``: Vulkan examples
