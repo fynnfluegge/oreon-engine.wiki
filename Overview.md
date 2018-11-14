@@ -4,7 +4,7 @@ The **Oreon-Engine** project is a maven project with the parent module "oreon-en
 
 The content of the submodules are explained below:
 
-```oe-core```: engine core with its core-logic, render-loop, math framework and the scenegraph.
+`oe-core`: engine core with its core-logic, render-loop, math framework and the scenegraph.
 
 ``oe-core-opengl``: OpenGL high-level Java API.
 
