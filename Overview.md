@@ -5,10 +5,10 @@ The "Oreon-Engine" project is a maven project with the parent module "oreon-engi
 The content of the submodules are explained below:
 "oe-core": engine core with its core-logic, render-loop, math framework and the scenegraph.
 
-"oe-core-opengl": OpenGL high-level API of the engine.
-"oe-core-vulkan": Vulkan high-level API of the engine.
+``oe-core-opengl``: OpenGL high-level API of the engine.
+``oe-core-vulkan``: Vulkan high-level API of the engine.
 
-´´oe-gl-components´´: Engine components like atmosphere, terrain or post processing effects only used by the OpenGL rendering engine.
+``oe-gl-components``: Engine components like atmosphere, terrain or post processing effects only used by the OpenGL rendering engine.
 
 "oe-vk-components": Engine components like atmosphere, terrain or post processing effects only used by the Vulkan rendering engine.
 
