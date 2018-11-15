@@ -4,7 +4,7 @@ The content of the submodules are explained below:
 
 
 | Module        | Description                                                                      |
-| ------------- |:--------------------------------------------------------------------------------:|
+|:------------- |:--------------------------------------------------------------------------------:|
 |``oe-core``    | engine core with its core-logic, render-loop, math framework and the scenegraph |
 |``oe-core-opengl``| OpenGL high-level Java API |
 |``oe-core-vulkan``| Vulkan high-level Java API |
