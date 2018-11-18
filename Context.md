@@ -2,4 +2,4 @@ As the first step in creating an application, the appropriate graphics-context m
 
 The OpenGL context is created with 
 
---GLContext.create();--
+```GLContext.create(); ``` 
