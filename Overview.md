@@ -2,6 +2,8 @@ This section gives an overview of the project structure with its modules and dep
 The **Oreon-Engine** project is a maven project with the parent module ``oreon-engine`` and several submodules.
 The content of the submodules are explained below:
 
+[Context](https://github.com/oreonengine/oreon-engine/wiki/Context)  
+
 
 | Module              | Description                                                                  |
 |:-------------------:|:----------------------------------------------------------------------------:|
