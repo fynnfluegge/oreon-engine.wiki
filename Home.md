@@ -1,8 +1,8 @@
 
-[Project Setup Guide](http://fynnfluegge.github.io/oreon-engine/_navigation/Getting_Started.html)   
-[Project Overview](https://github.com/oreonengine/oreon-engine/wiki/Project-Overview)  
-[Context](https://github.com/oreonengine/oreon-engine/wiki/Context)  
-[Config](https://github.com/oreonengine/oreon-engine/wiki/Config)   
+1. [Project Setup Guide](http://fynnfluegge.github.io/oreon-engine/_navigation/Getting_Started.html)   
+2. [Project Overview](https://github.com/oreonengine/oreon-engine/wiki/Project-Overview)  
+     * [Context](https://github.com/oreonengine/oreon-engine/wiki/Context)  
+     * [Config](https://github.com/oreonengine/oreon-engine/wiki/Config)   
 [Getting Started Guide](https://github.com/oreonengine/oreon-engine/wiki/Getting-Started-Guide)           
 [Core](https://github.com/oreonengine/oreon-engine/wiki/Core)  
 [OpenGL-Core](https://github.com/oreonengine/oreon-engine/wiki/Core-OpenGL)  
