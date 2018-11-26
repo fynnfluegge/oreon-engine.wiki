@@ -1,5 +1,5 @@
 
-[Getting Started Guide](http://fynnfluegge.github.io/oreon-engine/_navigation/Getting_Started.html)   
+[Project Setup Guide](http://fynnfluegge.github.io/oreon-engine/_navigation/Getting_Started.html)   
 [Overview](https://github.com/oreonengine/oreon-engine/wiki/Overview)  
 [Context](https://github.com/oreonengine/oreon-engine/wiki/Context)  
 [Config](https://github.com/oreonengine/oreon-engine/wiki/Config)          
