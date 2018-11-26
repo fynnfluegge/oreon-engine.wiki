@@ -62,4 +62,5 @@ validation.enable = 1
 |``multisamples``          | number of multisamples |
 |``fxaa.enable``          | FXAA enable/disable |
 |``bloom.enable``          | Bloom enable/disable |
+|``ssao.enable``          | SSAO enable/disable |
 |``validation``          | Vulkan Validation Layer enable/disable (only used by Vulkan contexts) |
