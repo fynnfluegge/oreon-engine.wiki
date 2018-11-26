@@ -39,8 +39,6 @@ screen.resolution.x = 1280
 screen.resolution.y = 720
 sightRange = 0.8
 
-validation.enable = 1
-
 multisamples = 8
 fxaa.enable = 1
 
@@ -50,6 +48,8 @@ motionBlur.enable = 0
 lightScattering.enable = 0
 depthOfFieldBlur.enable = 0
 lensFlare.enable = 0
+
+validation.enable = 1
 ```
 | Parameter | Description                                                                  |
 |:-------------------:|:----------------------------------------------------------------------------:|
@@ -58,3 +58,5 @@ lensFlare.enable = 0
 |``display.height``          | window height |
 |``screen.resolution.x``          | horizontal resolution |
 |``screen.resolution.y``          | vertical resolution |
+|``sightRange ``          | sight range in a 3D world |
+|``validation``          | Vulkan Validation Layer enable/disable (only used by Vulkan contexts) |
