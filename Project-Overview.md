@@ -65,4 +65,6 @@ validation.enable = 1
 |``ssao.enable``          | SSAO enable/disable |
 |``motionBlur.enable``          | Motion Blur enable/disable |
 |``lightScattering.enable``          | Light Scattering Blur enable/disable |
+|``depthOfFieldBlur.enable``          | Depth of Blur enable/disable |
+|``lensFlare.enable``          | Lens Flare enable/disable |
 |``validation``          | Vulkan Validation Layer enable/disable (only used by Vulkan contexts) |
