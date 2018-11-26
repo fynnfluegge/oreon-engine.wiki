@@ -63,4 +63,6 @@ validation.enable = 1
 |``fxaa.enable``          | FXAA enable/disable |
 |``bloom.enable``          | Bloom enable/disable |
 |``ssao.enable``          | SSAO enable/disable |
+|``motionBlur.enable``          | Motion Blur enable/disable |
+|``lightScattering.enable``          | Light Scattering Blur enable/disable |
 |``validation``          | Vulkan Validation Layer enable/disable (only used by Vulkan contexts) |
