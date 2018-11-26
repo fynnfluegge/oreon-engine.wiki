@@ -56,3 +56,5 @@ lensFlare.enable = 0
 |``display.title``          | window header title |
 |``display.width``          | window width |
 |``display.height``          | window height |
+|''screen.resolution.x``          | horizontal resolution |
+|''screen.resolution.y``          | vertical resolution |
