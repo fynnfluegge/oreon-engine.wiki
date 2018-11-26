@@ -27,4 +27,28 @@ A context is created with the ``create()`` method which is overwritten by ``GLCo
 
 ## Config
 The config file ``oe-config.properties`` must be located in the ``resources`` folder.
-Settings like window width/height, resolution and other properties are configured in this file.
+Settings like window width/height, resolution and some other parameters are configured in this file.
+Below is a sample configuration file:
+```
+display.title = OE Vulkan oreonworlds
+
+display.width = 1280
+display.height = 720
+screen.resolution.x = 1280
+screen.resolution.y = 720
+sightRange = 0.8
+
+validation.enable = 1
+
+// antialiasing
+multisamples = 8
+fxaa.enable = 1
+
+// post processing effects
+bloom.enable = 1
+ssao.enable = 0
+motionBlur.enable = 0
+lightScattering.enable = 0
+depthOfFieldBlur.enable = 0
+lensFlare.enable = 0
+```
