@@ -26,3 +26,4 @@ A context is created with the ``create()`` method which is overwritten by ``GLCo
 
 
 ## Config
+A config file ``oe-config.properties`` must be located in the ``resources`` folder.
