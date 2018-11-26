@@ -58,7 +58,7 @@ validation.enable = 1
 |``display.height``          | window height |
 |``screen.resolution.x``          | horizontal resolution |
 |``screen.resolution.y``          | vertical resolution |
-|``sightRange ``          | sight range in a 3D world |
+|``sightRange ``          | 3D camera sight range |
 |``multisamples``          | number of multisamples |
 |``fxaa.enable``          | FXAA enable/disable |
 |``bloom.enable``          | Bloom enable/disable |
