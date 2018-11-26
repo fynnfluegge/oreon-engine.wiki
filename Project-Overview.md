@@ -59,4 +59,7 @@ validation.enable = 1
 |``screen.resolution.x``          | horizontal resolution |
 |``screen.resolution.y``          | vertical resolution |
 |``sightRange ``          | sight range in a 3D world |
+|``multisamples``          | number of multisamples |
+|``fxaa.enable``          | FXAA enable/disable |
+|``bloom.enable``          | Bloom enable/disable |
 |``validation``          | Vulkan Validation Layer enable/disable (only used by Vulkan contexts) |
