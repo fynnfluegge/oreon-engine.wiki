@@ -19,7 +19,7 @@ The content of the submodules are explained below:
 |``examples-vulkan``  | Vulkan examples|
 
 ## Context
-As the first step in creating an application, the appropriate graphics-context must be created depending on which GPU-API the application is built upon. 
+The Context creation is the entry point of each application, since the appropriate graphics-context must be created depending on which GPU-API the application uses. 
 
 The OpenGL context is created with ``GLContext.create();`` .  
 The Vulkan context is created with ``VkContext.create();`` .  
