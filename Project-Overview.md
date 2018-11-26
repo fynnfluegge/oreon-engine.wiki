@@ -53,6 +53,6 @@ lensFlare.enable = 0
 ```
 | Parameter | Description                                                                  |
 |:-------------------:|:----------------------------------------------------------------------------:|
-|``display.title``          | application name shown on the window header |
+|``display.title``          | window header title |
 |``display.width``          | window width |
 |``display.height``          | window height |
