@@ -40,11 +40,9 @@ sightRange = 0.8
 
 validation.enable = 1
 
-// antialiasing
 multisamples = 8
 fxaa.enable = 1
 
-// post processing effects
 bloom.enable = 1
 ssao.enable = 0
 motionBlur.enable = 0
