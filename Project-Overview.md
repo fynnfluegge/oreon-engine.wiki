@@ -21,6 +21,8 @@ The content of the submodules are explained below:
 ## Context
 The Context creation is the entry point of each application, since the appropriate graphics-context must be created depending on which GPU-API the application uses. 
 
-The OpenGL context ``GLContext`` and the Vulkan context  ``VkContext`` are both derived from ``BaseContext``. 
+Both OpenGL context ``GLContext`` and Vulkan context  ``VkContext`` are derived from ``BaseContext``.
+The context is created with the ``create()`` method which is overwritten by ``GLContext`` and ``VkContext``.
+
 
 ## Config
