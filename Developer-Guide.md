@@ -1,3 +1,8 @@
+## Context
+The context creation is the entry point of each application, since the appropriate graphics-context must be created depending on which GPU-API is used (OpenGL and/or Vulkan). OpenGL and Vulkan contexts are implemented by the classes ``GLContext`` and ``VkContext``, respectively. 
+
+``GLContext`` and ``VkContext`` are derived from the class ``BaseContext``.
+A context is created with the ``create()`` method which is overwritten by ``GLContext`` and ``VkContext`` and defined in ``BaseContext``.
 
 ## Config
 The config file ``oe-config.properties`` must be located in the ``resources`` folder.
