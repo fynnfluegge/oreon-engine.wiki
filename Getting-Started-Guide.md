@@ -1,4 +1,4 @@
 # Run an Example Demo
-Coming soon
+There are some OpenGL and Vulkan Demos available in 
 # Create your first App
 Coming soon
