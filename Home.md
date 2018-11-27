@@ -1,6 +1,6 @@
 
 * [Overview](https://github.com/oreonengine/oreon-engine/wiki/Overview)  
-     - [Technology Stack](https://github.com/fynnfluegge/oreon-engine/wiki/Overview#technology-stackstructure)
+     - [Technology Stack](https://github.com/fynnfluegge/oreon-engine/wiki/Overview#technology-stack)
      - [Project Structure](https://github.com/fynnfluegge/oreon-engine/wiki/Overview#project-structure)  
 * [Project Setup](http://fynnfluegge.github.io/oreon-engine/_navigation/Getting_Started.html)   
 * [Getting Started](https://github.com/oreonengine/oreon-engine/wiki/Getting-Started)
