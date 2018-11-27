@@ -20,9 +20,7 @@ GLRenderEngine renderEngine = new GLRenderEngine();
 renderEngine.init();
 ```
 
-Optional GUIs must be created and added to the ``RenderEngine`` object **before** ``init()``
+Optional GUIs must be created and added to the ``RenderEngine`` object **before** ``init()`` call
 ```
-GLRenderEngine renderEngine = new GLRenderEngine();
 renderEngine.setGui(...);
-renderEngine.init();
 ```
