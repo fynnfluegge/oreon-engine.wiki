@@ -14,4 +14,4 @@ and/or
 VkContext.create();
 ```
 
-Next, the ``RenderEngine`` whioch should be used must be created and initialized.
+Next, the ``RenderEngine`` which should be used must be created and initialized.
