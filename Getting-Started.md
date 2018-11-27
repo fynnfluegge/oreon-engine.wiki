@@ -27,5 +27,9 @@ renderEngine.init();
 ```
 Once a ``RenderingEngine`` is created and initialized, objects can be added to the scene graph:
 ```
-a
+renderEngine.getScenegraph().addObject(new SkySphere());	
+renderEngine.getScenegraph().setWater(new Ocean());
+renderEngine.getScenegraph().setTerrain(new Terrain());
+renderEngine.getScenegraph().addObject(...)
+...
 ```
