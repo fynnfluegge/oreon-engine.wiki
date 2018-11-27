@@ -5,7 +5,7 @@ Feel free to play around with the config files in the resources folders [example
 
 # Create your first App
 The first step in order to build an app is to create the appropriate [Context](https://github.com/fynnfluegge/oreon-engine/wiki/Developer-Guide#context) (OpenGL/Vulkan).
-Hence, call
+Hence, initially call
 ```
 GLContext.create();
 ```
