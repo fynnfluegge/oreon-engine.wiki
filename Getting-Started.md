@@ -23,4 +23,5 @@ renderEngine.init();
 Optional GUIs must be created and added to the ``RenderEngine`` object **before** ``init()`` call
 ```
 renderEngine.setGui(...);
+renderEngine.init();
 ```
