@@ -4,4 +4,4 @@ Feel free to play around with the config files in the resources folders [example
 [examples-vulkan-resources](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/examples-vulkan/src/main/resources) and see how it affects the 3D world.
 
 # Create your first App
-The first step in order to build an app is to create the appropriate context (OpenGL and/or Vulkan).
+The first step in order to build an app is to create the appropriate [Context](https://github.com/fynnfluegge/oreon-engine/wiki/Developer-Guide#context) (OpenGL and/or Vulkan).
