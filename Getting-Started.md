@@ -19,3 +19,10 @@ Next, the ``RenderEngine`` which should be used must be created and initialized.
 GLRenderEngine renderEngine = new GLRenderEngine();
 renderEngine.init();
 ```
+Optional GUIs must be created and added to the ``RenderEngine`` object *before* ``init()``
+```
+```
+GLRenderEngine renderEngine = new GLRenderEngine();
+renderEngine.setGui(...);
+renderEngine.init();
+```
