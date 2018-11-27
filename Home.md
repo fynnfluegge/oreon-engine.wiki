@@ -5,4 +5,6 @@
      - [Context](https://github.com/fynnfluegge/oreon-engine/wiki/Project-Overview#context)  
      - [Config](https://github.com/fynnfluegge/oreon-engine/wiki/Project-Overview#config)   
 * [Getting Started](https://github.com/oreonengine/oreon-engine/wiki/Getting-Started)
-* [Developer Guide](https://github.com/oreonengine/oreon-engine/wiki/Developer-Guide)    
+* [Developer Guide](https://github.com/oreonengine/oreon-engine/wiki/Developer-Guide)  
+     - [Context](https://github.com/fynnfluegge/oreon-engine/wiki/Developer-Guide#context)  
+     - [Config](https://github.com/fynnfluegge/oreon-engine/wiki/Developer-Guide#config)    
