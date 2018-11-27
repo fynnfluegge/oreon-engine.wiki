@@ -18,5 +18,5 @@ The content of the submodules are explained below:
 |``oe-vk-engine``     | Vulkan deferred rendering pipeline and antialiasing |
 |``oe-common-ui``     | Generic User Interface API|
 |``oe-common-world``  | Generic Terrain/Planet and Water API|
-|``examples-opengl``  | OpenGL examples|
-|``examples-vulkan``  | Vulkan examples|
+|[examples-opengl](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/examples-opengl)  | OpenGL examples|
+|[examples-vulkan](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/examples-vulkan)  | Vulkan examples|
