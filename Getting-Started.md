@@ -25,7 +25,7 @@ Optional GUIs must be created and added to the ``RenderEngine`` object **before*
 renderEngine.setGui(...);
 renderEngine.init();
 ```
-Once a ``RenderingEngine`` is created and initialized, objects can be added to the scene graph:
+Once a ``RenderingEngine`` is created and initialized, arbitrary objects can be added to the scene graph:
 ```
 renderEngine.getScenegraph().addObject(...);	
 renderEngine.getScenegraph().setWater(...);
