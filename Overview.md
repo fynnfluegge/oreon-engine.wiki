@@ -10,10 +10,10 @@ The content of the submodules are explained below:
 | Module              | Description                                                                  |
 |:-------------------:|:----------------------------------------------------------------------------:|
 |[oe-core](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/oe-core)          | Engine core with its core-logic, render-loop, math framework and the scenegraph |
-|``oe-core-opengl``   | OpenGL high-level Java API |
-|``oe-core-vulkan``   | Vulkan high-level Java API |
-|``oe-gl-components`` | Engine components like atmosphere, terrain or post processing effects only used by the OpenGL rendering engine |
-|``oe-vk-components`` | Engine components like atmosphere, terrain or post processing effects only used by the Vulkan rendering engine |
+|[oe-gl-api](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/oe-gl-api)   | OpenGL high-level Java API |
+|[oe-vk-api](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/oe-vk-api)   | Vulkan high-level Java API |
+|[oe-gl-components](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/oe-gl-components) | Engine components like atmosphere, terrain or post processing effects only used by the OpenGL rendering engine |
+|[oe-vk-components](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/oe-vk-components) | Engine components like atmosphere, terrain or post processing effects only used by the Vulkan rendering engine |
 |``oe-gl-engine``     | OpenGL deferred rendering pipeline and antialiasing |
 |``oe-vk-engine``     | Vulkan deferred rendering pipeline and antialiasing |
 |[oe-common-ui](https://github.com/fynnfluegge/oreon-engine/tree/master/oreonengine/oe-common-ui)     | Generic User Interface API|
