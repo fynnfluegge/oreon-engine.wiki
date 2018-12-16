@@ -3,6 +3,7 @@
 * LWJGL 3.1
 * OpenGL 4.3
 * Vulkan 1.1
+* Lombok 1.18
 
 ## Project Structure
 This section gives an overview of the project structure with its modules and dependencies.
