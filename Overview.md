@@ -1,5 +1,8 @@
 ## Technology Stack
 * Java 8
+* LWJGL 3.1
+* OpenGL 4.3
+* Vulkan 1.1
 
 ## Project Structure
 This section gives an overview of the project structure with its modules and dependencies.
