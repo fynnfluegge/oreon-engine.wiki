@@ -1,5 +1,5 @@
 ## Technology Stack
-** Java 8
+* Java 8
 
 ## Project Structure
 This section gives an overview of the project structure with its modules and dependencies.
