@@ -1,5 +1,6 @@
 ## Technology Stack
-* Java 8
+* Java 8 
+* Maven
 * LWJGL 3.1
 * OpenGL 4.3
 * Vulkan 1.1
